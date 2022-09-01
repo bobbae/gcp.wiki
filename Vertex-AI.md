@@ -59,6 +59,9 @@ https://medium.com/google-cloud/explainable-ai-with-google-cloud-vertex-ai-3b5ce
 
 https://cloud.google.com/vertex-ai/docs/model-monitoring
 
+## Serving AI models
+https://cloud.google.com/ai-platform/prediction/docs/deploying-models
+
 ## Vertex AI Pipelines
 
 ### Orchestration of ML workflow using Vertex AI pipelines
