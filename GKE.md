@@ -131,6 +131,9 @@ A video about using Batch on GKE.
 
 [https://www.youtube.com/watch?v=qLSLs-ko3ik](https://www.youtube.com/watch?v=qLSLs-ko3ik)
 
+## Dataplane V2
+https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2
+
 ## GKE Operations
 
 A video about using Cloud Logging on [GKE](https://cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview).
