@@ -62,6 +62,9 @@ https://cloud.google.com/blog/topics/hybrid-cloud/edge-computing-architectural-c
 
 https://cloud.google.com/anthos/docs/tutorials/security
 
+### Security bulletins
+https://cloud.google.com/anthos/clusters/docs/security-bulletins
+
 ## Anthos Components
 
 https://cloud.google.com/anthos/docs/components
