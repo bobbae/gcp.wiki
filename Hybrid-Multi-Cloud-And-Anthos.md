@@ -13,6 +13,16 @@ https://cloud.google.com/service-mesh/docs/overview
 
 ## Setting up
 
+https://cloud.google.com/anthos/docs/setup/overview
+
+### Anthos Clusters
+
+https://cloud.google.com/anthos/clusters/docs
+
+
+### Multi-cluster use cases
+
+https://cloud.google.com/anthos/multicluster-management/use-cases
 ### Setting up Anthos on GCP
 https://cloud.google.com/anthos/docs/setup/set-up-google-cloud
 
@@ -40,22 +50,13 @@ Enterprises require multi-cloud solutions for their critical workloads. This str
 
 https://cloud.netapp.com/blog/gcp-cvo-blg-google-anthos-the-first-true-multi-cloud-platform
 
+## Connect agent
+https://cloud.google.com/anthos/fleet-management/docs/connect-agent
 ## Edge computing
 
 https://cloud.google.com/blog/topics/hybrid-cloud/edge-computing-architectural-challenges-and-pitfalls
 
-## Setting up Anthos
 
-https://cloud.google.com/anthos/docs/setup/overview
-
-## Anthos Clusters
-
-https://cloud.google.com/anthos/clusters/docs
-
-
-## Multi-cluster use cases
-
-https://cloud.google.com/anthos/multicluster-management/use-cases
 
 ## Anthos Security
 
