@@ -40,6 +40,9 @@ https://cloud.google.com/anthos/fleet-management/docs/fleet-concepts
 ### Fleet management
 https://cloud.google.com/anthos/fleet-management/docs
 
+### Connect agent
+https://cloud.google.com/anthos/fleet-management/docs/connect-agent
+
 ## Distributed Cloud
 
 https://cloud.google.com/distributed-cloud
@@ -49,9 +52,6 @@ https://cloud.google.com/distributed-cloud
 Enterprises require multi-cloud solutions for their critical workloads. This strategy requires them to build workloads that are portable across architectures.
 
 https://cloud.netapp.com/blog/gcp-cvo-blg-google-anthos-the-first-true-multi-cloud-platform
-
-## Connect agent
-https://cloud.google.com/anthos/fleet-management/docs/connect-agent
 ## Edge computing
 
 https://cloud.google.com/blog/topics/hybrid-cloud/edge-computing-architectural-challenges-and-pitfalls
