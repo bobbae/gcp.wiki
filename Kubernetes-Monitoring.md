@@ -83,3 +83,42 @@ Grafana has a pluggable data source model and comes bundled with rich support fo
 Weave Scope is a zero-configuration monitoring tool developed by Weaveworks. It generates a map of processes, containers, and hosts in a Kubernetes cluster to help understand Docker containers in real time. It can also be used to manage containers and run diagnostic commands on containers without leaving the graphical UI.
 
 https://github.com/weaveworks/scope
+
+## Cost
+
+### Cost of managed Kubernetes
+
+https://ubuntu.com/blog/managed-kubernetes-cheaper-than-aws
+
+
+### Keeping costs in check
+
+https://cast.ai/blog/keep-your-aws-kubernetes-costs-in-check-with-intelligent-allocation/
+
+
+### Cost comparison
+
+https://www.google.com/amp/s/www.parkmycloud.com/blog/kubernetes-pricing/amp/
+
+### Kubecost
+
+
+https://www.kubecost.com
+
+### loft
+
+https://loft.sh/blog/the-cost-of-managed-kubernetes-a-comparison/
+
+
+
+### anodot
+
+https://www.anodot.com/learning-center/cloud-cost-monitoring/
+
+
+## Health
+### Cloudhealth
+
+https://cloudhealth.vmware.com/
+
+
