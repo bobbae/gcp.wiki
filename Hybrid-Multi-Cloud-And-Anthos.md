@@ -2,6 +2,34 @@
 
 [Anthos](Anthos) is a modern application management platform that provides a consistent development and operations experience for cloud and on-premises environments. 
 
+## Technical overview
+https://cloud.google.com/anthos/docs/concepts/overview
+
+## Deployment options
+https://cloud.google.com/anthos/deployment-options
+
+## Service meshes
+https://cloud.google.com/service-mesh/docs/overview
+
+## Setting up
+
+### Setting up Anthos on GCP
+https://cloud.google.com/anthos/docs/setup/set-up-google-cloud
+
+### Setting up Anthos on-prem
+https://cloud.google.com/anthos/docs/setup/on-premises
+
+### Setting up Anthos on public clouds
+https://cloud.google.com/anthos/docs/setup/public-cloud
+
+### Attach third-party kubernetes clusters to Anthos
+https://cloud.google.com/anthos/clusters/docs/attached/how-to/attach-kubernetes-clusters
+
+## Fleet
+https://cloud.google.com/anthos/fleet-management/docs/fleet-concepts
+### Fleet management
+https://cloud.google.com/anthos/fleet-management/docs
+
 ## Distributed Cloud
 
 https://cloud.google.com/distributed-cloud
@@ -169,41 +197,4 @@ https://tanzu.vmware.com
 ### Cloud Foundry
 
 https://www.cloudfoundry.org/
-
-
-## Cost
-
-### Cost of managed Kubernetes
-
-https://ubuntu.com/blog/managed-kubernetes-cheaper-than-aws
-
-
-### Keeping costs in check
-
-https://cast.ai/blog/keep-your-aws-kubernetes-costs-in-check-with-intelligent-allocation/
-
-
-### Cost comparison
-
-https://www.google.com/amp/s/www.parkmycloud.com/blog/kubernetes-pricing/amp/
-
-### Kubecost
-
-
-https://www.kubecost.com
-
-### loft
-
-https://loft.sh/blog/the-cost-of-managed-kubernetes-a-comparison/
-
-
-
-### anodot
-
-https://www.anodot.com/learning-center/cloud-cost-monitoring/
-
-
-### Cloudhealth
-
-https://cloudhealth.vmware.com/
 
