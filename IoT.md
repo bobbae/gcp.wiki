@@ -5,9 +5,12 @@ https://www.hindawi.com/journals/jece/2017/9324035/
 
 Learn [how to create a Cloud IoT Core device registry]() and register a device. 
 
-
+### EMQX is Cloud IoT alternative
+https://emqx.medium.com/why-emqx-is-your-best-google-cloud-iot-core-alternative-1377da27dc06
 
 ### IoT Core
+
+Google Cloud IoT Core will be retired on August 16, 2023. 
 
 [Google Cloud Internet of Things (IoT) Core](https://cloud.google.com/iot/docs  ) is a fully managed service for securely connecting and managing [IoT devices](https://cloud.google.com/solutions/iot/kit ), from a few to millions. 
 
