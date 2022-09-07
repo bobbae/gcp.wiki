@@ -16,3 +16,6 @@ https://cloud.google.com/deploy/docs/skaffold
 ## Simplify DevOps using Skaffold
 
 https://cloud.google.com/blog/topics/developers-practitioners/simplify-your-devops-using-skaffold
+
+## Skaffold for local java app development
+https://bijukunjummen.medium.com/skaffold-for-local-java-app-development-e04271573acb
