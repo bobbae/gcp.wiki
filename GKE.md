@@ -193,6 +193,8 @@ https://github.com/terraform-google-modules/terraform-google-kubernetes-engine
 
 https://betterprogramming.pub/how-to-set-up-argo-cd-with-terraform-to-implement-pure-gitops-d5a1d797926a
 
+#### Building a fleet with ArgoCD and GKE
+https://cloud.google.com/blog/products/containers-kubernetes/building-a-fleet-with-argocd-and-gke
 
 #### Schedule kubernetes cluster size scaling 
 
