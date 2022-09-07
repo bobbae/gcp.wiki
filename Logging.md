@@ -245,6 +245,9 @@ You can use log-based alerts to notify you whenever a specific message appears i
 
 https://cloud.google.com/logging/docs/alerting/log-based-alerts
 
+## Logging query language
+https://medium.com/google-cloud/optimise-cloud-logging-in-google-cloud-with-logging-query-language-6f4e4ba417b0
+
 ## Routing logs
 
 Cloud Logging receives log entries through the Cloud Logging API where they pass through the Log Router. The sinks in the Log Router check each log entry against existing inclusion and exclusion filters that determine if the log entry should be sent to storage destinations, including in Cloud Logging buckets, or excluded entirely from ingestion by Cloud Logging. You can use sinks to route logs to multiple destinations.
