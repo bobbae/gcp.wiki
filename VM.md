@@ -126,12 +126,16 @@ https://developer.amd.com/sev/
 #### Shielded GKE nodes
 https://cloud.google.com/kubernetes-engine/docs/how-to/shielded-gke-nodes
 
+## VM Manager
+https://medium.com/google-cloud/google-cloud-vm-manager-378f6c6bf6d7
+
 ## Virtual Machine related topics
 
 ### Intel VT-x and AMD SVM
 
 
 https://www.anandtech.com/show/2480/9
+
 
 ### TPU VMs
 https://cloud.google.com/tpu/docs/system-architecture-tpu-vm
