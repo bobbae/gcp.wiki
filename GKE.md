@@ -199,3 +199,9 @@ https://cloud.google.com/blog/products/containers-kubernetes/building-a-fleet-wi
 #### Schedule kubernetes cluster size scaling 
 
 https://maherrahman1.medium.com/scaling-nodes-in-kubernetes-on-a-schedule-24f991529e96
+
+#### GKE with CertManager
+https://joachim8675309.medium.com/gke-with-certmanager-9bc00b086b73
+
+#### GKE with gRPC and ingress-nginx
+https://joachim8675309.medium.com/gke-with-grpc-and-ingress-nginx-644730915677
