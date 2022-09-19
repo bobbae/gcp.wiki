@@ -13,6 +13,8 @@ Bigtable is a compressed, high performance, proprietary data storage system buil
 
 [https://cloud.google.com/bigtable/docs](https://cloud.google.com/bigtable/docs)
 
+### How Google scales ad personalization with Bigtable
+https://cloud.google.com/blog/products/data-analytics/how-google-scales-ad-personalization-with-bigtable
 ## History and Usage
 
 Bigtable development began in 2004 and is now used by a number of Google applications, such as web indexing, MapReduce, which is often used for generating and modifying data stored in Bigtable, Google Maps, Google Book Search, "My Search History", Google Earth, Blogger.com, Google Code hosting, YouTube, and Gmail. Google's reasons for developing its own database include scalability and better control of performance characteristics.
