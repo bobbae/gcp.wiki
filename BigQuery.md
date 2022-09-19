@@ -313,6 +313,7 @@ https://cloud.google.com/bigquery/docs/materialized-views-intro
 
 https://cloud.google.com/blog/products/data-analytics/extending-bigquery-functions
 
+https://cloud.google.com/bigquery/docs/reference/standard-sql/remote-functions
 
 https://towardsdatascience.com/remote-functions-in-bigquery-af9921498438
 
