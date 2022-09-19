@@ -9,7 +9,7 @@ https://en.wikipedia.org/wiki/Computer_data_storage
 - [Block Storage](https://en.wikipedia.org/wiki/Block-level_storage)
 - [Network Attached Storage](NAS)
 - [Storage Area Network](https://en.wikipedia.org/wiki/Storage_area_network)
-
+- [Backup and Disaster recovery](https://cloud.google.com/solutions/backup-dr)
 
 
 ## Google Cloud Storage Products
