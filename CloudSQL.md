@@ -28,6 +28,10 @@ https://medium.com/@bvjebin/connecting-to-alloydb-from-your-local-39ca8f326ea9
 #### PostgreSQL to AlloyDB migration
 https://cloud.google.com/blog/products/databases/database-migration-service-supports-migration-to-alloydb-for-postgresql
 
+#### Postgres, AlloyDB and Spanner 
+
+https://weiyuan-liu.medium.com/postgresql-on-google-cloud-alloydb-cloud-sql-or-cloud-spanner-b03c391bd853
+
 ### Database Migration Service
 
 [Database Migration Service](https://cloud.google.com/database-migration
