@@ -21,6 +21,8 @@ https://blog.searce.com/deploy-applications-to-gke-using-google-cloud-deploy-f1f
 
 https://github.com/GoogleCloudPlatform/professional-services/tree/main/examples/cloudbuild-selective-deployment
 
+### Secure CICD
+https://cloud.google.com/blog/products/devops-sre/devsecops-and-cicd-using-google-cloud-built-in-services
 
 ### CICD Pipelines with Cloud Build and Artifact Registry
 
