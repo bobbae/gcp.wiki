@@ -203,6 +203,9 @@ https://www.yugabyte.com/yugabytedb/
 
 https://github.com/pingcap/tidb
 
+## Golang API
+https://cloud.google.com/blog/topics/developers-practitioners/golangs-databasesql-driver-support-cloud-spanner-now-generally-available
+
 ## Examples
 
 ### Migrating a PHP application to Spanner
