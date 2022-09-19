@@ -2,7 +2,6 @@
 
 Datastream supports streaming from Oracle and MySQL databases into Cloud Storage. The service offers streamlined integration with Dataflow templates to power up-to-date materialized views in BigQuery for analytics, replicate your databases into Cloud SQL or Cloud Spanner for database synchronization, or leverage the event stream directly from Cloud Storage to realize event-driven architectures.
 
-
 ## Concepts
 
 https://cloud.google.com/datastream/docs/concepts
@@ -47,3 +46,6 @@ https://medium.com/google-cloud/what-a-beautiful-stream-40319ac3aaff
 https://cloud.google.com/datastream/docs/using-datastream-apis
 
 
+
+## Datastream for BigQuery
+https://cloud.google.com/blog/topics/developers-practitioners/golangs-databasesql-driver-support-cloud-spanner-now-generally-available
