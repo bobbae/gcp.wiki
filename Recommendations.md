@@ -91,6 +91,10 @@ https://cloud.google.com/retail/recommendations-ai/docs/apis
 
 https://cloud.google.com/retail/recommendations-ai/docs#videos
 
+## Building Recommendation systems with Deep learning instead of matrix multiplication
+
+https://medium.com/google-cloud/recommendation-systems-with-deep-learning-69e5c1772571
+
 ## Tutorials
 
 ### Creating Personalized Movie recommendations
