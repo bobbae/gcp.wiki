@@ -167,6 +167,9 @@ https://towardsdatascience.com/predict-transactions-on-your-website-using-big-qu
 ### Training a ML model using GA4 data
 https://medium.com/getindata-blog/a-step-by-step-guide-to-training-a-machine-learning-model-using-bigqueryml-bqml-25317f90b7bb
 
+### Prediction model for the Movie Score using BQML
+
+https://cloud.google.com/blog/topics/developers-practitioners/databases-google-cloud-part-6-bigquery-and-no-code-sql-only-ml
 ## Qwiklabs
 
 
