@@ -44,6 +44,9 @@ https://cloud.google.com/blog/products/databases/cloud-sql-launches-support-for-
 ) features reduce downtime when a zone or instance becomes unavailable which might happen during a zonal outage, or when an instance becomes corrupted.
 
 
+### Backup and Disaster recovery
+https://cloud.google.com/solutions/backup-dr
+
 ### Importing and exporting data
 
 
