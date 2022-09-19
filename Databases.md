@@ -22,6 +22,9 @@ https://cloud.google.com/blog/products/databases/industry-leading-reliability-gl
 * [IBM  DB2 database](https://www.ibm.com/cloud/db2-on-cloud)
 * [SAP HANA Cloud](   https://www.sap.com/products/hana/cloud.html )
 
+## Google Database encryption
+
+https://cloud.google.com/blog/topics/inside-google-cloud/architecting-for-database-encryption-on-google-cloud
 
 ## Database paradigms
 
