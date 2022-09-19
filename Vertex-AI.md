@@ -11,6 +11,10 @@ https://cloud.google.com/vertex-ai/docs/general/general-concepts
 ## Getting started
 https://cloud.google.com/blog/products/ai-machine-learning/getting-started-with-vertex-ai
 
+### Going from notebook to a production ML model
+https://cloud.google.com/blog/products/ai-machine-learning/go-from-a-notebook-to-a-production-ml-model
+
+
 ## Datasets
 
 https://cloud.google.com/vertex-ai/docs/datasets/datasets
