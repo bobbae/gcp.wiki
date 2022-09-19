@@ -25,6 +25,9 @@ https://cloud.google.com/blog/products/databases/alloydb-for-postgresql-intellig
 
 https://medium.com/@bvjebin/connecting-to-alloydb-from-your-local-39ca8f326ea9
 
+#### PostgreSQL to AlloyDB migration
+https://cloud.google.com/blog/products/databases/database-migration-service-supports-migration-to-alloydb-for-postgresql
+
 ### Database Migration Service
 
 [Database Migration Service](https://cloud.google.com/database-migration
