@@ -23,6 +23,8 @@ https://faun.pub/understand-gcp-7-types-of-load-balancers-and-their-limitations-
 
 [https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed](https://cloud.google.com/blog/products/networking/google-cloud-networking-in-depth-cloud-load-balancing-deconstructed)
 
+### HTTPS Load balancer modes
+https://cloud.google.com/load-balancing/docs/https#load-balancer-mode
 
 ### Internal load balancing
 GCP Internal load balancing is architected using Andromeda, Google’s software-defined network virtualization platform. Internal load balancing also includes support for clients across VPNs.
