@@ -99,6 +99,8 @@ https://medium.com/javarevisited/10-best-google-cloud-certifications-to-aim-1ade
 
 https://github.com/ddneves/awesome-gcp-certifications
 
+https://github.com/sathishvj/awesome-gcp-certifications
+
 https://jackraiferbaruch.medium.com/book-review-professional-cloud-architect-google-cloud-certification-guide-a2686c0665f7
 
 
