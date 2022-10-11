@@ -15,7 +15,8 @@ A Virtual Private Cloud (VPC) network is a virtual version of a physical network
 
 Cloud Platform firewalls, routing, and forwarding rules all leverage the underlying internal [Andromeda]( https://cloud.google.com/blog/products/gcp/enter-andromeda-zone-google-cloud-platforms-latest-networking-stack) APIs and infrastructure.
 
-
+## VPC Design considerations
+https://medium.com/@pbijjala/vpc-design-considerations-for-google-cloud-71ce67427256
 
 ## Migrate from on-prem to cloud using VPC
 
