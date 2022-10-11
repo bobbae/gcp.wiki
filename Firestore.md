@@ -63,6 +63,13 @@ https://firebase.google.com/docs/database/rtdb-vs-firestore
 
 There's no way option to delete Firestore in Firebase UI, neither in Google Cloud. You can remove the whole project or let it be. You won't be billed for it if you don't use it.
 
+## Quick starts
+
+https://cloud.google.com/firestore/docs/quickstarts
+
+##  How-to guides
+https://cloud.google.com/firestore/docs/how-to
+
 ## Examples
 
 ### Example Bookshelf
