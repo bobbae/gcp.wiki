@@ -72,16 +72,7 @@ https://medium.com/kpmg-uk-engineering/vpc-service-controls-secured-data-sharing
 ### Auto mode vs Custom mode VPC network creation
 https://cloud.google.com/vpc/docs/vpc#subnet-ranges
 
-
-## Private Google Access
-
-VM instances that only have internal IP addresses (no external IP addresses) can use Private Google Access. They can reach the external IP addresses of Google APIs and services. The source IP address of the packet can be the primary internal IP address of the network interface or an address in an alias IP range that is assigned to the interface. If you disable Private Google Access, the VM instances can no longer reach Google APIs and services; they can only send traffic within the VPC network.
-
-https://cloud.google.com/vpc/docs/private-google-access
-
-### Configuring Private Google Access
-
-https://cloud.google.com/vpc/docs/configure-private-google-access
+## Access APIs and services
 
 ### Private Service Connect 
 
@@ -105,6 +96,11 @@ https://cloud.google.com/vpc/docs/private-google-access
 When a Compute Engine VM lacks an external IP address assigned to its network interface, it can only send packets to other internal IP address destinations. You can allow these VMs to connect to the set of external IP addresses used by [Google APIs and services](https://developers.google.com/apis-explorer/) by enabling Private Google Access on the subnet used by the VM's network interface.
 
 https://cloud.google.com/vpc/docs/configure-private-google-access
+
+
+### Private Google Access on-prem hybrid
+
+https://cloud.google.com/vpc/docs/private-google-access-hybrid
 
 ## IPAM Autopilot
 
