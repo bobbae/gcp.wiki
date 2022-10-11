@@ -295,6 +295,9 @@ https://teachablemachine.withgoogle.com/
 ### Public sector examples
 https://cloud.google.com/blog/topics/public-sector/accelerating-aiml-adoption-public-sector-three-ways-get-started
 
+### Googles Open source AI contributions
+https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-open-source-contributions-unlock-ai-innovation
+
 ## Tutorials
 
 - https://developers.google.com/machine-learning/crash-course
