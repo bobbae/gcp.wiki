@@ -88,9 +88,23 @@ https://cloud.google.com/vpc/docs/configure-private-google-access
 
 https://cloud.google.com/vpc/docs/private-service-connect
 
+#### Exposing the client behind Private Service Connect
 https://medium.com/google-cloud/exposing-the-client-behind-psc-2471a851ae23
 
+#### Private service connect to connect privately with google APIs and services
 https://faun.pub/private-service-connect-to-connect-privately-with-google-apis-and-services-e91da2f26a7a
+
+
+### Private Service Access
+https://cloud.google.com/vpc/docs/private-services-access
+
+### Private Google Access
+https://cloud.google.com/vpc/docs/private-google-access
+
+#### Configure Private Google Access
+When a Compute Engine VM lacks an external IP address assigned to its network interface, it can only send packets to other internal IP address destinations. You can allow these VMs to connect to the set of external IP addresses used by [Google APIs and services](https://developers.google.com/apis-explorer/) by enabling Private Google Access on the subnet used by the VM's network interface.
+
+https://cloud.google.com/vpc/docs/configure-private-google-access
 
 ## IPAM Autopilot
 
