@@ -72,8 +72,8 @@ https://cloud.google.com/ai-platform/prediction/docs/deploying-models
 
 https://cloud.google.com/vertex-ai/docs/pipelines
 
-
-
+### Building reusable ML workflows using pipeline templates
+https://cloud.google.com/blog/topics/developers-practitioners/building-reusable-machine-learning-workflows-pipeline-templates
 
 ### Serverless Spark components for Vertex AI Pipelines
 
