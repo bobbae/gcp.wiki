@@ -55,3 +55,9 @@ https://medium.com/@adi.fu7/ai-accelerators-part-iv-the-very-rich-landscape-1748
 
 ## Managing TPUs
 https://cloud.google.com/tpu/docs/managing-tpus-tpu-vm
+
+## Examples
+
+### Building large scale recommenders using Cloud TPUs
+
+https://cloud.google.com/blog/topics/developers-practitioners/building-large-scale-recommenders-using-cloud-tpus
