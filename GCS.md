@@ -30,6 +30,9 @@ If you have a large number of files to upload you can use the gsutil -m option, 
 
 https://cloud.google.com/storage/docs/working-with-big-data
 
+## New Gcloud storage CLI
+https://cloud.google.com/blog/products/storage-data-transfer/new-gcloud-storage-cli-for-your-data-transfers
+
 ## Using buckets to host a static website
 
 You can use Cloud Storage bucket to host a static website for a domain you own.
