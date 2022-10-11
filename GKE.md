@@ -78,10 +78,14 @@ Workload Identity allows workloads in your GKE clusters to impersonate Identity 
 
 https://cloud.google.com/kubernetes-engine/docs/how-to/workload-identity
 
-
+#### GKE and Workload identity
 https://debricked.com/blog/what-is-gke-workload-identity/
 
+#### Secure way for GKE applications to access GCP services
 https://medium.com/zeotap-customer-intelligence-unleashed/gke-workload-identity-a-secure-way-for-gke-applications-to-access-gcp-services-f880f4e74e8c
+
+#### Use Workload identity for access provisioning of GKE services on google cloud
+https://medium.com/codex/how-to-use-workload-identity-for-access-provisioning-of-kubernetes-services-on-google-cloud-7123f93c28b8
 
 ### Terraform Workload Identity
 
