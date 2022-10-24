@@ -57,6 +57,9 @@ https://blog.back4app.com/firebase-vs-firestore/
 
 https://firebase.google.com/docs/database/rtdb-vs-firestore
 
+## Firestore Time to Live
+
+https://cloud.google.com/blog/products/databases/manage-storage-costs-using-time-to-live-in-firestore/
 
 ## Firestore COUNT()
 
