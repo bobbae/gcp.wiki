@@ -35,3 +35,10 @@ https://cloud.google.com/deploy/docs/skaffold
 ### How-to Guides
 
 https://cloud.google.com/deploy/docs/how-to
+
+
+## Examples
+
+### Deploy ML models to the edge server with Cloud Deploy and Cloud Workflows 
+
+https://medium.com/google-cloud/deploy-machine-learning-models-to-the-edge-server-with-cloud-deploy-and-cloud-workflows-cfc1540ef6fc
