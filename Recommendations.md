@@ -86,6 +86,9 @@ Keeping your catalog up to date and recording user events successfully is import
 
 https://cloud.google.com/retail/recommendations-ai/docs/apis
 
+## ML-fueled recommendations and Active assist
+
+https://cloud.google.com/blog/products/management-tools/exciting-updates-on-active-assist-from-google-cloud-next22/
 
 ## Videos
 
