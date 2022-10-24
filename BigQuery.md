@@ -644,9 +644,13 @@ https://cloud.google.com/blog/products/identity-security/announcing-new-bigquery
 
 #### Restricting access to columns
 https://medium.com/plumbersofdatascience/restrict-access-to-columns-on-bigquery-1550895b3356
+
 #### BigQuery row-level security
 
 https://cloud.google.com/blog/products/data-analytics/bigquery-provides-tighter-controls-over-data-access
+
+
+https://medium.com/@aaronblythe_70600/using-bigquery-row-level-security-on-an-entire-table-658c489c134e
 
 #### Column based data masking
 https://medium.com/codex/google-improves-data-security-in-bigquery-195a90cc5b85
