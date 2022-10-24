@@ -37,6 +37,9 @@ https://rajathithanrajasekar.medium.com/retrieve-recommendation-details-across-a
 [Active Assist](https://cloud.google.com/solutions/active-assist) is a portfolio of tools that use data, intelligence, and machine learning to reduce cloud complexity and administrative toil, making it easy to optimize your cloud's security, performance, and cost.
 
 
+### Proactive Database Wellness with Active Assist
+https://cloud.google.com/blog/products/databases/proactive-database-wellness-with-active-assist/
+
 ## FinOps
 
 [FinOps](  FinOps) is shorthand for “Cloud Financial Operations” or “Cloud Financial Management” or “Cloud Cost Management”. It is the practice of bringing financial accountability to the variable spend model of cloud, enabling distributed teams to make business trade-offs between speed, cost, and quality.
