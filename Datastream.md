@@ -19,6 +19,9 @@ https://cloud.google.com/datastream/docs/concepts
 
 https://cloud.google.com/blog/products/data-analytics/serverless-change-data-capture-and-replication
 
+## Implementing Change Data Capture using GCP Datastream
+https://poojakelgaonkar.medium.com/implementing-change-data-capture-using-gcp-datastream-c340238b5d2b
+
 ## Using Datastream into MongoDB
 
 
