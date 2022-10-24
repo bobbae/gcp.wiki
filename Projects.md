@@ -1,5 +1,9 @@
 ## Project ideas
 
+### Hackathons
+
+https://devpost.com/hackathons
+
 ### Serverless examples
 
 https://cloud.google.com/blog/products/serverless/serverless-hackathon-winners-announced
