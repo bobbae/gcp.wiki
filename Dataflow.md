@@ -67,12 +67,6 @@ https://cloud.google.com/blog/products/data-analytics/debunking-myths-about-pyth
 
 ## Examples
 
-### Example Notebook
-
-In [this notebook]( https://colab.research.google.com/github/apache/beam/blob/master/examples/notebooks/get-started/try-apache-beam-py.ipynb  ), we set up your development environment and work through a simple example using the [DirectRunner](https://beam.apache.org/documentation/runners/direct/). You can explore other runners with the [Beam Capability Matrix](https://beam.apache.org/documentation/runners/capability-matrix/).
-
-
-
 
 ### Word Count Example
 
@@ -97,9 +91,23 @@ https://doppelfelix.medium.com/using-apache-beam-to-automate-your-preprocessing-
 https://medium.com/antvoice-tech/how-we-are-streaming-thousands-of-rows-per-second-into-bigquery-part-i-google-cloud-dataflow-9465fdcd436d
 
 
-### Creating a pipeline
+
+### Example Apache Beam Notebook
+
+In [this notebook]( https://colab.research.google.com/github/apache/beam/blob/master/examples/notebooks/get-started/try-apache-beam-py.ipynb  ), we set up your development environment and work through a simple example using the [DirectRunner](https://beam.apache.org/documentation/runners/direct/). You can explore other runners with the [Beam Capability Matrix](https://beam.apache.org/documentation/runners/capability-matrix/).
+
+
+### Creating a pipeline using Apache Beam interactive runner
 
 Using the Apache Beam interactive runner with JupyterLab notebooks lets you [iteratively develop pipelines]( https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development ), inspect your pipeline graph, and parse individual [PCollections](https://cloud.google.com/dataflow/model/pcollection) in a read-eval-print-loop (REPL) workflow. These Apache Beam notebooks are made available through [AI Platform Notebooks](https://cloud.google.com/ai-platform/notebooks/docs).
+
+
+### Interactive Pipeline development using Apache Beam notebooks
+
+https://cloud.google.com/dataflow/docs/guides/interactive-pipeline-development
+
+### Interactive Beam Pipeline Notebook ML inference at scale
+https://cloud.google.com/blog/products/data-analytics/interactive-beam-pipeline-ml-inference-at-scale-in-notebook/
 
 
 ### Dataflow Templates 
