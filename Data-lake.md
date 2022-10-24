@@ -20,6 +20,9 @@ https://cloud.google.com/blog/products/data-analytics/unifying-data-lakes-and-da
 
 https://medium.com/google-cloud/gcp-biglake-introduction-570fb88be132
 
+### Apache Iceberg
+https://cloud.google.com/blog/products/data-analytics/announcing-apache-iceberg-support-for-biglake/
+
 ## Data Mining
 
 https://www.guru99.com/data-mining-tutorial.html
