@@ -220,3 +220,6 @@ https://medium.com/@jason19930803/gcp-restore-cloud-sql-to-instance-in-another-p
 ### Bi-directional replication for Cloud SQL for PostgreSQL using logical replication
 https://cloud.google.com/blog/products/databases/setting-bi-directional-replication-for-cloud-sql-for-postgresql
 
+### Configure Google Cloud Datastream for only certain DML’s on PostgreSQL as source
+
+https://medium.com/google-cloud/configure-google-cloud-datastream-for-only-certain-dmls-on-postgresql-as-source-16e4ad789ef8
