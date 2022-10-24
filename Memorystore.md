@@ -21,3 +21,8 @@ Memorystore for Memcached is a fully managed Memcached service for Google Cloud.
 https://cloud.google.com/memorystore/docs/memcached
 
 
+## Tutorials
+
+### Using Envoy to create cross-region replicas for Cloud Memorystore Redis
+
+https://cloud.google.com/blog/products/databases/creating-regional-replicas-for-cloud-memorystore-for-redis/
