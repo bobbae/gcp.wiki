@@ -34,9 +34,21 @@ https://cloud.google.com/products/operations
 
 https://cloud.google.com/logging/docs/concepts
 
+### Log routing
+
+https://cloud.google.com/logging/docs/routing/overview
+
+### Log buckets
+
+https://cloud.google.com/logging/docs/routing/overview#buckets
+
 ### Write logs to Cloud Logging in python
 
 https://medium.com/codex/how-to-write-logs-to-google-cloud-logging-in-python-46e7b514c60b
+
+### Cloud Logging Pricing
+https://cloud.google.com/blog/topics/cost-management/how-to-approach-cloud-logging-pricing-for-cloud-admins/
+
 
 ## Cloud Logs Explorer
 
