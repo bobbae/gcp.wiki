@@ -817,6 +817,10 @@ https://cloud.google.com/bigquery/docs/visualize-jupyter
 
 https://medium.com/codeshake/bigquery-101-how-to-tame-the-beast-part-3-212356720b18
 
+## BigQuery Data backup and Disaster recovery strategies
+https://cloud.google.com/blog/topics/developers-practitioners/backup-disaster-recovery-strategies-bigquery/
+
+
 ## BigQuery tutorials
 
 [https://cloud.google.com/bigquery/docs/tutorials](https://cloud.google.com/bigquery/docs/tutorials)
