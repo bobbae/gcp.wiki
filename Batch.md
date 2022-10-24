@@ -5,3 +5,9 @@ https://cloud.google.com/blog/products/compute/new-batch-service-processes-batch
 ## Getting started
 
 https://cloud.google.com/batch/docs/get-started
+
+## Tutorials
+
+### Run a batch job using Workflows
+
+https://cloud.google.com/workflows/docs/tutorial-batch-and-workflows
