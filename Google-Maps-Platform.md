@@ -1,9 +1,6 @@
 
 
 
-## Google Maps Platform
-
-
 http://mapsplatform.google.com/
 
 [Google Maps Platform](https://developers.google.com/maps/documentation/) includes Maps SDKs for Android and iOS, Maps Static API,
@@ -31,6 +28,11 @@ https://cloud.google.com/blog/products/maps-platform/meet-next-generation-mobile
 ### Enhanced Map Style
 
 https://cloud.google.com/blog/products/maps-platform/enhanced-map-style-rolling-out-default-basemap-november
+
+
+### Map customization demos 
+
+https://cloud.google.com/blog/products/maps-platform/explore-new-map-customization-demos/
 
 ### Qwiklabs
 
