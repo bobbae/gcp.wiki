@@ -7,3 +7,6 @@ https://cloud.google.com/biglake#section-2
 ## Introduction to BigLake tables
 
 https://cloud.google.com/bigquery/docs/biglake-intro
+
+## Manage and Process Unstructured data
+https://cloud.google.com/blog/products/data-analytics/how-to-manage-and-process-unstructured-data-in-bigquery/
