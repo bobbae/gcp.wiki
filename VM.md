@@ -108,6 +108,8 @@ https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms
 
 https://cloud.google.com/blog/products/compute/google-cloud-spot-vm-use-cases-and-best-practices
 
+https://cloud.google.com/blog/topics/cost-management/rethinking-your-vm-strategy-spot-vms/
+
 
 #### Run Fault-tolerant workload on Spot VMs
 
