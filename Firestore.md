@@ -83,6 +83,10 @@ https://cloud.google.com/nodejs/getting-started
 
 https://medium.com/@xathis/import-csv-firebase-firestore-without-code-gui-tool-3987923947b6
 
+### Building scalable real-time applications with Firestore
+
+https://cloud.google.com/blog/products/databases/building-scalable-real-time-applications-with-firestore/
+
 
 
 ### Reading configuration data from Firestore using REST API
