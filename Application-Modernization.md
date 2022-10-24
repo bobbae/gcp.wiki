@@ -37,3 +37,5 @@ https://cloud.google.com/solutions/mainframe-modernization
 
 ## Google Cloud Technical Guides for Startups
 https://cloud.google.com/blog/products/application-modernization/google-cloud-technical-guides-for-startups/
+
+https://cloud.google.com/blog/topics/startups/google-cloud-technical-guides-for-startups-start
