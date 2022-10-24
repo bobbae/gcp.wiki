@@ -102,6 +102,13 @@ At every replica that is a leader, each spanserver implements a lock table to im
 
 Spanner is global database system, per region we’ll get minimum of 3 shards. Each shard will be in each zone. A shard is called as [Split](  https://cloud.google.com/spanner/docs/schema-and-data-model#database-splits ). 
 
+### Lock contention
+
+https://cloud.google.com/spanner/docs/use-lock-and-transaction-insights
+
+### Lock insights
+
+https://cloud.google.com/blog/products/databases/introducing-lock-insights-and-transaction-insights-for-spanner/
 
 ### CAP
 
