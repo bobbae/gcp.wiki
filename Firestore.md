@@ -58,6 +58,9 @@ https://blog.back4app.com/firebase-vs-firestore/
 https://firebase.google.com/docs/database/rtdb-vs-firestore
 
 
+## Firestore COUNT()
+
+https://cloud.google.com/blog/products/databases/aggregating-data-with-firestore/
 
 ## Deleting Firestore database
 
