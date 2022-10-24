@@ -1,21 +1,20 @@
-Use machine learning on a single cloud-based platform to automatically classify, extract, and enrich data within your documents to unlock insights. To learn more about Document AI, see Document AI basics.
+https://cloud.google.com/document-ai
 
-Using Document AI, you can:
 
-- Convert images to text
-- Classify documents
-- Analyze and extract entities
+## Overview
 
-Document AI release features:
+https://cloud.google.com/document-ai/docs/overview
 
-- General processors - Document OCR (Optical Character Recognition), Form parser, and Document splitter.
-- Lending DocAI processors - Several lending processors are now available: 1003, 1040, 1040 Schedule C, 1099-MISC, 1099-DIV, 1099-INT, 1099-G, bank statement, pay slip, W2, W9 parsers, as well as lending document splitter & classifier.
-- Procurement DocAI processors - Procure-to-pay processors are now available: procurement document splitter, as well as invoice and expense (formerly receipt) processor.
-- Human in the Loop (HITL) - HITL enables human verification and corrections to ensure accuracy of data extracted by Document AI processors before it is used in critical business applications
+## Key features
+https://cloud.google.com/document-ai#section-3
 
 ## Quickstart
 
 https://cloud.google.com/document-ai/docs/setup
+
+## Use cases
+https://cloud.google.com/document-ai#section-7
+
 
 ### Form processing in the console 
 
