@@ -87,6 +87,9 @@ https://capnproto.org/
 
 https://cloud.google.com/blog/products/api-management/understanding-grpc-openapi-and-rest-and-when-to-use-them
 
+## gRPC observability
+
+https://cloud.google.com/blog/products/networking/introducing-grpc-observability-for-microservices/
 
 ## gRPC Endpoints Tutorials
 
