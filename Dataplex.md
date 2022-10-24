@@ -24,6 +24,10 @@ https://cloud.google.com/dataplex/docs/build-a-data-mesh
 https://cloud.google.com/blog/products/data-analytics/build-a-data-mesh-on-google-cloud-with-dataplex-now-generally-available
 
 
+### Data Mesh on GCP using BigQuery and DataPlex
+
+https://cloud.google.com/blog/products/data-analytics/building-a-data-mesh-on-google-cloud-using-bigquery-and-dataplex/
+
 
 ### data mesh patterns for cloud migration 
 
