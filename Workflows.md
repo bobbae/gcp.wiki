@@ -29,6 +29,10 @@ Workflows publish [connectors](https://cloud.google.com/workflows/docs/connector
 
 https://cloud.google.com/workflows/docs/reference/googleapis
 
+### Workflows syntax cheatsheet
+
+https://cloud.google.com/workflows/docs/reference/syntax/syntax-cheat-sheet
+
 ### Connectors Samples 
 
 https://cloud.google.com/workflows/docs/connectors-samples
