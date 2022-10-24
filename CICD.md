@@ -215,3 +215,8 @@ https://genekuo.medium.com/setting-up-a-ci-cd-pipeline-on-gcp-with-terraform-539
 
 ## CICD with Cloud Build on Compute Engine
 https://blog.searce.com/ci-cd-with-cloud-build-on-compute-engine-451ccb7b8a1
+
+
+## CICD of DAGs on Google Cloud Composer with Google Cloud Build
+
+https://medium.com/cts-technologies/a-centralised-approach-to-cicd-of-dags-on-google-cloud-composer-with-google-cloud-build-part-1-1ab2aaf53f99
