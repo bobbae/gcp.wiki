@@ -232,6 +232,8 @@ A time series is a collection of data that consists of measurements and the time
 There are [different schema design patterns]( https://cloud.google.com/bigtable/docs/keyvis-overview  ) for storing time series data in Cloud Bigtable.
 
 
+### key salting
+https://cloud.google.com/blog/products/databases/cloud-bigtable-schema-optimization-key-salting/
 
 
 ### Key Visualizer
