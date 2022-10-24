@@ -34,6 +34,7 @@ https://cloud.google.com/anthos/service-mesh
 ## Examples
 
 ### Expose Online Boutique app on service mesh through GKE ingress
+
 https://cloud.google.com/architecture/exposing-service-mesh-apps-through-gke-ingress
 
 ### Sock shop
