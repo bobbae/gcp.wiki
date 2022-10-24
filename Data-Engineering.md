@@ -192,6 +192,11 @@ https://martinfowler.com/articles/data-mesh-principles.html
 
 https://medium.com/google-cloud/10-reasons-why-you-should-not-adopt-data-mesh-7a0b045ea40f
 
+### Data Mesh on GCP using BigQuery and DataPlex
+
+https://cloud.google.com/blog/products/data-analytics/building-a-data-mesh-on-google-cloud-using-bigquery-and-dataplex/
+
+
 ## Examples
 
 ### Data stack architecture at Monzo
