@@ -50,6 +50,9 @@ https://cloud.google.com/blog/products/databases/cloud-sql-launches-support-for-
 [HA](https://cloud.google.com/sql/docs/mysql/high-availability
 ) features reduce downtime when a zone or instance becomes unavailable which might happen during a zonal outage, or when an instance becomes corrupted.
 
+#### Managing high availability with Cloud SQL features
+
+https://cloud.google.com/blog/products/databases/managing-high-availability-with-cloud-sql-features/
 
 ### Backup and Disaster recovery
 https://cloud.google.com/solutions/backup-dr
