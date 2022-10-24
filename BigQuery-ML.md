@@ -13,7 +13,7 @@ https://towardsdatascience.com/creating-a-machine-learning-model-with-sql-81d843
 
 https://cloud.google.com/bigquery-ml/docs/linear-regression-tutorial
 
-To forecast numerical values with a linear model
+### Forecast numerical values with a linear model
 
 https://machinelearningmastery.com/linear-regression-for-machine-learning/
 
@@ -22,10 +22,10 @@ https://machinelearningmastery.com/linear-regression-for-machine-learning/
 
 https://cloud.google.com/bigquery-ml/docs/logistic-regression-prediction
 
-For classification use cases when the choice is between only two different options (Yes or No, 1 or 0, True or False)
-
+### Implementing Binary Logistic Regression
 https://towardsdatascience.com/implementing-binary-logistic-regression-in-r-7d802a9d98fe
 
+### BigQuery ML in production
 https://towardsdatascience.com/super-fast-machine-learning-to-production-with-bigquery-ml-53c43b3825a3
 
 
@@ -90,14 +90,14 @@ For developing TensorFlow models for classification or regression scenarios, avo
 
 https://machinelearningmastery.com/what-is-deep-learning/
 
-
+#### BigQuery ML NYC Bike Sharing DNN Example
 https://github.com/PacktPublishing/Machine-Learning-with-BigQuery-ML/blob/master/Chapter11/nyc_bike_sharing_dnn.sql
 
 ### Explainable AI and BigQuery ML
 
 https://medium.com/codex/using-explainable-ai-in-bigquery-ml-1ec9ac0a7228
 
-### Vertex AI Pipelines
+### Vertex AI Pipelines and BigQuery ML
 
 
 https://cloud.google.com/blog/topics/developers-practitioners/announcing-bigquery-and-bigquery-ml-operators-vertex-ai-pipelines
@@ -162,6 +162,8 @@ https://medium.com/@jakob.salomonsson/predicting-the-fare-on-a-billion-taxi-trip
 
 https://towardsdatascience.com/predict-transactions-on-your-website-using-big-query-ml-c365f58d29ca
 
+### Apply ML to unstructured data using BigQuery ML
+https://cloud.google.com/blog/products/data-analytics/how-to-apply-machine-learning-to-unstructured-data-using-bigqueryml/
 
 
 ### Training a ML model using GA4 data
