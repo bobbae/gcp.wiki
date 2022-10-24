@@ -1,5 +1,6 @@
 [Google Cloud Deploy](https://cloud.google.com/deploy) makes managed continuous delivery to GKE.  
 
+Not to be confused with [Cloud Deployment Manager](Cloud-Deployment-Manager).
 
 https://cloud.google.com/blog/products/devops-sre/google-cloud-deploy-automates-deploys-to-gke
 
