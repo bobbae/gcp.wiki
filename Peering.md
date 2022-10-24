@@ -25,3 +25,7 @@ Carrier Peering is useful if installing equipment isn’t an option or you would
 In this configuration, you connect to Google via a new link connection that you install to a partner carrier that is already connected to the Google network itself.
 
 You will run BGP or use static routing over that link. All traffic destined to Google rides over this new link. Traffic to other sites on the internet rides your regular internet connection.
+
+## Reliable peering
+
+https://cloud.google.com/blog/products/networking/reliable-google-peering-interconnection-with-isp/
