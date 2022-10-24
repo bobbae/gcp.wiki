@@ -36,11 +36,20 @@ https://grpc.io/docs/languages/go/alts/
 
 ## Cloud EKM
 
+https://cloud.google.com/kms/docs/ekm
+
 [Key Access Justifications](https://cloud.google.com/blog/products/identity-security/control-access-to-gcp-data-with-key-access-justifications) works with [Cloud EKM](https://cloud.google.com/kms/docs/ekm) to greatly advance the control you have over your data. 
 
 
 https://cloud.google.com/blog/products/identity-security/whats-new-with-cloud-ekm
 
+### Cloud trust paradox
+https://cloud.google.com/blog/products/identity-security/trust-a-cloud-provider-that-enables-you-to-trust-them-less
+
+
+### Use EKM to resolve Cloud trust paradox
+
+https://cloud.google.com/blog/products/identity-security/how-cloud-ekm-can-help-resolve-the-cloud-trust-paradox/
 
 ### Reference architectures for reliable deployment of Cloud EKM services
 
