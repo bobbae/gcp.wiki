@@ -80,3 +80,6 @@ https://cloud.google.com/solutions/contract-doc-ai
 ## Document AI JSON tool
 
 https://medium.com/google-cloud/document-ai-json-tool-ab8084aed89a
+
+## Document AI automation 
+https://cloud.google.com/blog/topics/public-sector/automate-document-processing-document-ai-government/
