@@ -19,6 +19,11 @@ https://www.freecodecamp.org/news/what-is-google-dataproc/
 ### Tuning Spark Applications to Efficiently Utilize Dataproc Cluster
 https://medium.com/paypal-tech/tuning-spark-applications-to-efficiently-utilize-dataproc-cluster-11bd51b36fe1
 
+## BigQuery Stored Procedures for Apache Spark
+
+
+https://cloud.google.com/blog/products/data-analytics/build-limitless-workloads-on-bigquery/
+
 
 ## Serverless Spark
 https://cloud.google.com/blog/products/data-analytics/making-serverless-spark-even-more-powerful
