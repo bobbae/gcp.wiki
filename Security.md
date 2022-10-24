@@ -38,6 +38,9 @@ https://portswigger.net/web-security/all-materials/detailed
 
 https://cloud.google.com/security/infrastructure/design
 
+## Shared Fate
+https://www.forbes.com/sites/googlecloud/2022/04/19/demystifying-shared-fate-a-new-approach-to-understand-cybersecurity/?sh=6a5731f3d6df
+
 ## Privacy
 
 We need a holistic approach to security and [privacy](Privacy) and must protect information through its entire lifecycle, from the moment it's captured to the day it's destroyed.
@@ -252,6 +255,9 @@ https://cloud.google.com/docs/security/infrastructure/design#access-management-o
 [IAM](IAM) lets you grant granular access to specific Google Cloud resources and helps prevent access to other resources.
 
 https://cloud.google.com/iam/docs/overview
+
+### Sensitive Actions
+https://cloud.google.com/blog/products/identity-security/announcing-sensitive-actions-to-help-keep-accounts-secure/
 
 
 ## Chronicle
