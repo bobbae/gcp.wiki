@@ -41,6 +41,11 @@ https://cloud.google.com/blog/products/databases/migrate-oracle-to-postgresql
 
 https://cloud.google.com/blog/products/databases/migrate-your-databases-to-google-cloud-with-the-new-database-migration-program
 
+#### Database Migration and REST API
+
+https://medium.com/google-cloud/cruising-through-database-migration-service-on-google-cloud-the-rest-api-way-8164660a757b
+
+
 ### In-pace updates 
 
 https://cloud.google.com/blog/products/databases/cloud-sql-launches-support-for-in-place-upgrades
