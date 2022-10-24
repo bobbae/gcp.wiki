@@ -34,6 +34,10 @@ https://cloud.google.com/blog/products/maps-platform/enhanced-map-style-rolling-
 
 https://cloud.google.com/blog/products/maps-platform/explore-new-map-customization-demos/
 
+### Demos
+
+https://mapsplatform.google.com/resources/demo-gallery/
+
 ### Qwiklabs
 
 
