@@ -377,6 +377,11 @@ https://cloud.google.com/blog/topics/developers-practitioners/debugging-cloud-sp
 ### Troubleshooting cloud spanner applications with opencensus metrics
 https://cloud.google.com/blog/products/spanner/troubleshooting-cloud-spanner-applications-with-opencensus-metrics
 
+
+### Using Spanner with Online Boutique sample apps
+
+https://medium.com/google-cloud/use-google-cloud-spanner-with-the-online-boutique-sample-apps-f7248e077339
+
 ## Qwiklabs
 
 
