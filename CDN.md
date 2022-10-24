@@ -4,6 +4,15 @@
 
 https://cloud.google.com/cdn/docs/overview
 
+### Dynamic compression
+https://cloud.google.com/cdn/docs/dynamic-compression
+
+### Custom cache keys
+https://cloud.google.com/cdn/docs/using-cache-keys
+
+### First contentful paint
+https://web.dev/fcp/
+
 
 ### Using CDN with backend bucket
 
