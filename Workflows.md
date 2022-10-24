@@ -228,3 +228,6 @@ https://cloud.google.com/blog/topics/developers-practitioners/analyzing-twitter-
 ### Store Workflows states in Firestore
 
 https://medium.com/google-cloud/worklows-state-management-with-firestore-99237f08c5c5
+
+### Executing commands from Workflows
+https://medium.com/google-cloud/executing-commands-gcloud-kubectl-from-workflows-ad6b85eaf39c
