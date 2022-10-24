@@ -183,7 +183,8 @@ https://cloud.google.com/blog/products/ai-machine-learning/learn-how-google-clou
 
 https://cloud.google.com/blog/products/ai-machine-learning/top-google-cloud-speech-api-codelabs
 
-
+### Speech on Device
+https://cloud.google.com/blog/products/ai-machine-learning/speech-on-device-run-server-quality-speech-ai-locally/
 
 ## Difference between AutoML and Cloud Natural language API
 
