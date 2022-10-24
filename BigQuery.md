@@ -1,7 +1,14 @@
 
 [BigQuery](https://cloud.google.com/bigquery/docs)  is Google Cloud's [fully managed](https://www.youtube.com/watch?v=kKBnFsNWwYM), [serverless](serverless), petabyte-scale, SQL [data warehouse](https://cloud.google.com/solutions/bigquery-data-warehouse)  that lets you run [analytics over vast amounts](https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained-blog-series)  of data.
 
-## Quickstart
+
+
+## Quick starts
+
+https://cloud.google.com/bigquery/docs/quickstarts
+
+
+## Quickstart with bq command line
 
 https://cloud.google.com/bigquery/docs/quickstarts/quickstart-command-line
 
@@ -10,12 +17,30 @@ https://cloud.google.com/bigquery/docs/quickstarts/quickstart-command-line
 
 https://medium.com/@knoldus/google-bigquery-an-introduction-to-big-data-analytics-platform-43a8935b69f3
 
+## Using BigQuery sandbox
+
+
+https://cloud.google.com/bigquery/docs/sandbox
+
+## Using BigQuery Omni with AWS
+
+https://cloud.google.com/bigquery/docs/omni-aws-introduction
+
+## Using BigQuery Omni with Azure
+
+https://cloud.google.com/bigquery/docs/omni-azure-introduction
+
+## Query unpartitioned data in Cloud Storage
+
+https://cloud.google.com/bigquery/docs/external-data-cloud-storage
+
+
 ### Using bq CLI
 
 https://codelabs.developers.google.com/codelabs/bigquery-cli
 
 
-### python
+### Using BigQuery with python
 
 https://github.com/googleapis/python-bigquery
 
