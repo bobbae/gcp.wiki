@@ -48,6 +48,8 @@ https://github.com/collections/machine-learning
 
 [BigQuery ML](BigQuery-ML) lets you create and execute machine learning models in BigQuery using standard SQL queries.
 
+## OpenXLA
+https://cloud.google.com/blog/products/ai-machine-learning/googles-open-source-momentum-openxla-new-partnerships/
 
 ## GCP ML Solutions
 
