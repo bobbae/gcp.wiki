@@ -125,6 +125,10 @@ https://firebase.googleblog.com/2021/10/push-notification-delivery-insights.html
 https://firebase.google.com/docs/remote-config
 
 
+### Supabase
+
+https://koptional.com/article/why-we%E2%80%99re-moving-away-from-firebase
+
 ### Firefoo
 
 https://firefoo.app/
