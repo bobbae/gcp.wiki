@@ -44,6 +44,10 @@ https://cloud.google.com/blog/products/data-analytics/accelerate-time-to-value-w
 
 https://cloud.google.com/blog/products/data-analytics/unlocking-opportunities-data-transformation
 
+## Open data system
+
+https://cloud.google.com/blog/products/data-analytics/building-most-open-data-cloud-all-data-all-source-any-platform/
+
 ## Database options
 
 One of Google Cloud Platform's competitive advantages is the [strong ecosystem of managed databases](https://www.youtube.com/watch?v=3aHBkfBRFEU). 
