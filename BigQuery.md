@@ -73,11 +73,18 @@ Each time BigQuery executes a query, it executes [a full-column scan](https://to
 
 https://cloud.google.com/files/BigQueryTechnicalWP.pdf
 
+### Partitioned Tables
 https://cloud.google.com/bigquery/docs/querying-partitioned-tables
 
+
+### Performance input
 https://github.com/jorwalk/data-engineering-gcp/blob/master/know/bigquery/best-practices-performance-input.md
 
+### Query Optimization
 https://cloud.google.com/architecture/bigquery-data-warehouse#query_optimization
+
+### Temporary Tables
+https://towardsdatascience.com/bigquery-sql-optimization-2-with-temp-tables-to-fast-results-41869b15fcff
 
 ### Data Types
 
