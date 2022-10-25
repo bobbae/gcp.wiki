@@ -36,7 +36,8 @@ You can share AI assets within your organization by [uploading them to your orga
 Here is an example:
 [Introduction to Neural Networks on AI Hub](https://aihub.cloud.google.com/p/products%2Fbda88ef5-fbf1-4d54-8d61-51433f30cb47)
 
-
+## Translation Hub
+https://cloud.google.com/blog/products/ai-machine-learning/google-ai-agents-translation-documents-contact-centers/
 
 ## Links
 
