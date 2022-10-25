@@ -58,3 +58,7 @@ https://medium.com/google-cloud/stop-worrying-about-bigquery-pii-how-to-automate
 
 ### Data de-identification 
 https://cloud.google.com/healthcare-api/docs/concepts/de-identification
+
+
+### Digital Sovereignty in Europe
+https://cloud.google.com/blog/products/identity-security/advancing-digital-sovereignty-on-europes-terms/
