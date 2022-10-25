@@ -86,3 +86,7 @@ https://devopsquare.com/cloud-build-notifications-in-google-chat-317d277c5d4a
 ### Cloud Build Email
 
 https://medium.com/datamindedbe/sending-mail-from-google-cloud-build-8b15da779c8f
+
+### Integrating Gitlab repository with Cloud Build triggers via Webhook 
+https://medium.com/google-cloud/approach-1-integrating-gitlab-repository-with-cloud-build-triggers-via-webhook-and-creating-ci-cd-2f9d3327936b
+
