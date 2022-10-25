@@ -55,6 +55,10 @@ Summary of google cloud services in [4 words](https://github.com/gregsramblings/
 
 https://googlecloudcheatsheet.withgoogle.com/
 
+### Infrastructure Modernization
+
+https://cloud.google.com/blog/products/infrastructure-modernization/open-infrastructure-announcements-at-google-cloud-next/
+
 ## Compare Platforms
 
 [Here are some comparisons](https://cloud.google.com/docs/compare) to [AWS](AWS), [Azure](https://azure.microsoft.com/), [Openstack](https://www.openstack.org/) and On-prem.
