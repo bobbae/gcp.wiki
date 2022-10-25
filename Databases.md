@@ -13,6 +13,8 @@ https://cloud.google.com/blog/products/databases/google-clouds-key-investment-ar
 
 https://cloud.google.com/blog/products/databases/industry-leading-reliability-global-scale-open-standards-google-cloud-databases
 
+
+https://cloud.google.com/blog/products/databases/unifying-expanding-optimizing-databases-next22/
 ## Cloud Databases
 
 * [GCP Database Products](https://cloud.google.com/products/databases)
