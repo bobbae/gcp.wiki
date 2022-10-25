@@ -96,6 +96,8 @@ https://medium.com/google-cloud/authentication-between-microservices-is-it-reall
 
 [JSON Web Tokens](https://jwt.io/) are an open, industry standard RFC 7519 method for representing claims securely between two parties.
 
+https://engineering.sada.com/how-to-use-json-web-tokens-for-service-to-service-authentication-b272059b7ed5
+
 ### PASETO
 
 https://developer.okta.com/blog/2019/10/17/a-thorough-introduction-to-paseto
