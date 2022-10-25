@@ -23,6 +23,15 @@ https://medium.com/google-cloud/gcp-biglake-introduction-570fb88be132
 ### Apache Iceberg
 https://cloud.google.com/blog/products/data-analytics/announcing-apache-iceberg-support-for-biglake/
 
+
+### Delta Lake
+
+https://delta.io/
+
+https://docs.databricks.com/delta/index.html
+
+https://medium.com/google-cloud/delta-tables-with-dataproc-jupyter-and-bigquery-ea2509ca9e0f
+
 ## Data Mining
 
 https://www.guru99.com/data-mining-tutorial.html
