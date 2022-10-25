@@ -22,9 +22,10 @@ https://cloud.google.com/dataform/docs/quickstart
 https://medium.com/google-cloud/how-to-dataform-in-google-cloud-part-1-86bce30216fd
 
 
+### Building Data Pipelines in BigQuery with Dataform
+https://cuberoot31.com/building-data-pipelines-in-google-bigquery-with-dataform/
 
 
-
-#### Dataform SQLX
+### Dataform SQLX
 
 https://docs.dataform.co/introduction/dataform-in-5-minutes
