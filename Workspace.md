@@ -179,3 +179,7 @@ This lab covers Google Cloud's [BigQuery](http://cloud.google.com/bigquery) API 
 
 ### G-suite domain takeover
 https://infosecwriteups.com/gsuite-domain-takeover-through-delegation-9d6664c91142
+
+## Ecosystem
+
+https://cloud.google.com/blog/products/workspace/how-google-workspace-is-building-the-open-hybrid-work-platform/
