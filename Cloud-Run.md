@@ -113,3 +113,7 @@ https://medium.com/google-cloud/pre-heating-cloud-run-apps-for-crisp-ux-d13c341e
 
 ### Simple scheduled workloads 
 https://betterprogramming.pub/simple-scheduled-workloads-using-google-cloud-b23448a027ff
+
+### Deployment of MEAN stack w/ MongoDB Atlas, Cloud Run, and HashiCorp Terraform
+
+https://cloud.google.com/blog/topics/developers-practitioners/easy-deployment-mean-stack-w-mongodb-atlas-cloud-run-and-hashicorp-terraform
