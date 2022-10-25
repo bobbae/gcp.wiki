@@ -5,13 +5,16 @@
 https://kubernetes.io/docs/concepts/security/overview/
 
 
-## Issues
+## Kubernetes Security Issues
 
 https://www.vmware.com/topics/glossary/content/kubernetes-security
 
 Kubernetes security is important throughout the container lifecycle due to the distributed, dynamic nature of a Kubernetes cluster. Different security approaches are required for each of the three phases of an application lifecycle: build, deploy, and runtime. 
 
 https://techbeacon.com/security/how-track-security-problems-your-kubernetes-deployments
+
+## Hardening GKE workload
+https://medium.com/@pbijjala/considerations-for-hardening-your-gke-a-workload-perceptive-943be26949d2
 
 ## Using Google-managed SSL certificates 
 
