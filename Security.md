@@ -16,6 +16,8 @@ https://www.oreilly.com/library/view/building-secure-and/9781492083115/
 
 [Security Command Center](https://cloud.google.com/security-command-center) is Google Cloud's centralized vulnerability and threat reporting service.
 
+### Chronicle Security Operations
+https://cloud.google.com/blog/products/identity-security/introducing-chronicle-security-operations
 
 ### Software Delivery Shield
 https://cloud.google.com/blog/products/devops-sre/introducing-software-delivery-shield-from-google-cloud/
