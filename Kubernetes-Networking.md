@@ -21,6 +21,10 @@ https://kubernetes.io/docs/concepts/cluster-administration/networking/
 
 https://morioh.com/p/12ec1b56bf4c
 
+## GKE networking deployment
+
+https://medium.com/@pbijjala/3-key-best-practices-for-gke-deployment-4fa132e157e2
+
 ## Docker Networking vs. Kubernetes Networking
 
 The [Docker networking model](https://docs.docker.com/network/) relies, by default, on a virtual bridge network. It is a per-host private network where containers get attached and allocated a private IP address. 
