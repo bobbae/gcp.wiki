@@ -112,6 +112,8 @@ Apigee adapter for Envoy.
 
 [https://www.youtube.com/watch?v=XW3AXQfAaQc](https://www.youtube.com/watch?v=XW3AXQfAaQc)
 
+## Microservices Authentication using Ambassador API gateway on GKE
+https://blog.searce.com/microservices-authentication-using-ambassador-api-gateway-on-gke-76437fcbd2c2
 
 ## Linkerd
 
