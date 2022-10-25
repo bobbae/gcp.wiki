@@ -183,3 +183,7 @@ https://infosecwriteups.com/gsuite-domain-takeover-through-delegation-9d6664c911
 ## Ecosystem
 
 https://cloud.google.com/blog/products/workspace/how-google-workspace-is-building-the-open-hybrid-work-platform/
+
+## Workflows and Workspace integration
+
+https://medium.com/google-cloud/workflows-that-pause-and-wait-for-human-approvals-from-google-sheets-53673ced2a81
