@@ -309,6 +309,9 @@ https://medium.com/pipeline-a-data-engineering-resource/how-to-use-logging-query
 
 https://cloud.google.com/logging/tutorials
 
+### Anomaly detection using Google Clouds Timeseries Insights API
+https://medium.com/google-cloud/perform-real-time-anomaly-detection-using-google-clouds-timeseries-insights-api-part-ii-54520586ad6d
+
 ## Quickstarts
 
 ### Quickstart using Logs Explorer
