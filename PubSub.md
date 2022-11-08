@@ -21,7 +21,8 @@ https://cloud.google.com/blog/products/data-analytics/easier-and-cheaper-with-pu
 ### Choosing PubSub or PubSub lite
 
 https://cloud.google.com/pubsub/docs/choosing-pubsub-or-lite
-
+### Using Terraform to create BigQuery subscriptions to read from PubSub
+https://tech.loveholidays.com/90-cost-saving-using-terraform-to-create-bigquery-subscriptions-to-read-from-pubsub-e6a6333368d9
 
 ### Cloud Tasks
 
