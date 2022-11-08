@@ -46,6 +46,8 @@ https://cloud.google.com/logging/docs/routing/overview#buckets
 
 https://cloud.google.com/logging/docs/log-analytics
 
+https://cloud.google.com/blog/products/data-analytics/top-10-reasons-to-get-started-with-log-analytics-powered-by-bq/
+
 ### Write logs to Cloud Logging in python
 
 https://medium.com/codex/how-to-write-logs-to-google-cloud-logging-in-python-46e7b514c60b
