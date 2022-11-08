@@ -129,6 +129,10 @@ https://cloud.google.com/spanner/docs/introspection
 
 https://cloud.google.com/blog/products/databases/track-and-integrate-change-data-with-spanner-change-streams
 
+### LOCK_SCANNED_RANGES
+
+https://medium.com/google-cloud/understanding-lock-scanned-ranges-hint-of-cloud-spanner-5d245ecf7e9c
+
 ### Google F1 
 
 [F1](https://research.google/pubs/pub41344/) is a distributed relational database built to support the Google AdWords business.  
