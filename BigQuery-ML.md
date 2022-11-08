@@ -6,6 +6,7 @@
 
 https://towardsdatascience.com/creating-a-machine-learning-model-with-sql-81d843a5307c
 
+https://medium.com/@alidoggaz/doing-ai-with-sql-syntax-bigquery-cea910b47bb7
 
 ## BigQuery ML Algorithms supported
 
