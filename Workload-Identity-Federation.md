@@ -10,7 +10,8 @@ You can use identity federation with Amazon Web Services (AWS), or with any iden
 
 https://cloud.google.com/iam/docs/workload-identity-federation
 
-
+### Using Workload Identity Federation with another GCP project
+https://medium.com/google-cloud/use-workload-identity-federation-with-another-gcp-project-98dc3b1c236c
 
 ### OIDC
 
