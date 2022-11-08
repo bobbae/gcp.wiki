@@ -28,6 +28,10 @@ https://mkuthan.github.io/blog/2022/01/28/stream-processing-part1/
 
 https://mkuthan.github.io/blog/2022/03/08/stream-processing-part2/
 
+
+### SCIO Scala API
+
+https://cloud.google.com/blog/products/data-analytics/developing-beam-pipelines-using-scala/
 ### Alternatives
 
 Cloud Dataflow is not the first big data processing engine.  You can use [Apache Spark](Spark) in Google Cloud [Dataproc](Dataproc) Service, [Cloud Composer](Composer) based on  [Airflow](https://airflow.apache.org/) and [Cloud Workflows](Workflows). 
