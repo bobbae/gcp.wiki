@@ -89,6 +89,8 @@ https://cloud.google.com/managed-prometheus
 
 https://cloud.google.com/blog/products/devops-sre/easy-managed-prometheus-metrics-service-for-kubernetes
 
+https://cloud.google.com/blog/topics/developers-practitioners/databases-google-cloud-part-7-managed-service-prometheus-serverless-mongodb-atlas-and-finale/
+
 ## ELK
 
 [ELK Stack](https://www.elastic.co/what-is/elk-stack) provides similar features.
