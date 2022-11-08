@@ -60,6 +60,8 @@ https://cloud.google.com/blog/topics/developers-practitioners/introducing-parall
 
 https://cloud.google.com/workflows/docs/execute-parallel-steps
 
+## Workflows Tips
+https://medium.com/google-cloud/workflows-tipsn-tricks-d7196eb5098d
 
 ## Other tools related to workflows
 
