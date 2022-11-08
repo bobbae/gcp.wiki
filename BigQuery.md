@@ -73,6 +73,10 @@ Each time BigQuery executes a query, it executes [a full-column scan](https://to
 
 https://cloud.google.com/files/BigQueryTechnicalWP.pdf
 
+
+### Internals
+https://medium.com/google-cloud/bigquery-basics-internals-part-2-7769f59d01e4
+
 ### Partitioned Tables
 https://cloud.google.com/bigquery/docs/querying-partitioned-tables
 
