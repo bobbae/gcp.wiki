@@ -42,6 +42,10 @@ https://cloud.google.com/logging/docs/routing/overview
 
 https://cloud.google.com/logging/docs/routing/overview#buckets
 
+### Log Analytics
+
+https://cloud.google.com/logging/docs/log-analytics
+
 ### Write logs to Cloud Logging in python
 
 https://medium.com/codex/how-to-write-logs-to-google-cloud-logging-in-python-46e7b514c60b
