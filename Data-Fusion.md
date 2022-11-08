@@ -140,3 +140,5 @@ https://jtaras.medium.com/cloud-data-fusion-customizing-compute-profiles-at-runt
 ### Update deployed pipelines through REST API
 
 https://jtaras.medium.com/cloud-data-fusion-update-deployed-pipelines-through-rest-api-2be0ad25e25f
+### Building job metadata pipelines
+https://jtaras.medium.com/cloud-data-fusion-building-job-metadata-pipelines-356a5a0f6a83
