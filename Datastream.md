@@ -27,6 +27,8 @@ https://poojakelgaonkar.medium.com/implementing-change-data-capture-using-gcp-da
 
 https://cloud.google.com/blog/products/databases/get-real-time-analytics-data-with-datastream-and-mongodb
 
+## CDC with Striim
+https://cloud.google.com/blog/products/data-analytics/data-integration-from-oracle-to-google-bigquery-using-striim/
 
 ## Datastream How-to Guides
 
