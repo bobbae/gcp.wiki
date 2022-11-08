@@ -49,6 +49,8 @@ https://medium.com/google-cloud/cloud-run-and-cloud-functions-does-the-region-ch
 
 https://github.com/GoogleCloudPlatform/functions-framework-python
 
+https://medium.com/google-cloud/gcp-cloud-functions-develop-it-the-right-way-82e633b07756
+
 ### Cloud Functions for .NET
 
 [https://cloud.google.com/blog/products/application-development/introducing-net-google-cloud-functions](https://cloud.google.com/blog/products/application-development/introducing-net-google-cloud-functions)
