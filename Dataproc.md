@@ -18,7 +18,7 @@ Dataproc Serverless lets you run Spark batch workloads without requiring you to 
 
 https://cloud.google.com/dataproc-serverless/docs
 
-
+https://medium.com/geekculture/creating-serverless-spark-jobs-with-google-cloud-dd84c375947d
 ### Fast export large database tables — using GCP Serverless Dataproc
 
 
