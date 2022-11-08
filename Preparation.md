@@ -90,6 +90,7 @@ know that you have the [necessary amount of GCP knowledge](https://www.examtopic
 
 [Sign up]( https://cloud.google.com/certification/register  ) for the [Professional Cloud Architect exam](https://cloud.google.com/certification/guides/professional-cloud-architect) or [other GCP exams](https://www.youtube.com/watch?v=Kub0oH6TFKw) . During [the exam](https://www.youtube.com/watch?v=2Djgv5YTj1s) for the Cloud Architect Certification, some of the questions may refer you to [case studies](https://cloud.google.com/certification/guides/professional-cloud-architect/).  
 
+https://sathishvj.medium.com/faqs-on-google-cloud-gcp-certifications-6676d07c9725
 
 https://cloud.google.com/blog/topics/training-certifications/preparing-for-the-associate-cloud-engineer-certification
 
