@@ -377,6 +377,13 @@ https://cloud.google.com/compute/docs/ip-addresses
 
 https://cloud.google.com/compute/docs/internal-dns
 
+## Committed Use discounts
+
+https://cloud.google.com/compute/docs/instances/committed-use-discounts-overview
+
+
+https://cloud.google.com/blog/products/compute/save-money-with-the-new-compute-engine-flexible-cuds/
+
 ## Auto Healing
 
 https://cloud.google.com/compute/docs/tutorials/high-availability-autohealing
