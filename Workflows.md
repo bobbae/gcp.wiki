@@ -9,6 +9,7 @@ If you want to process events or chain APIs in a [serverless](Serverless) way, o
 
 https://cloud.google.com/blog/products/application-development/get-to-know-google-cloud-workflows
 
+https://medium.com/google-cloud/gcp-cloud-workflows-orchestrate-in-declarative-way-3cfacda25028
 
 ## Orchestration vs Choreography
 
