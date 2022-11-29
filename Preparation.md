@@ -45,11 +45,11 @@ https://cloud.google.com/blog/topics/training-certifications/google-cloud-certif
 
 https://cloud.google.com/blog/topics/training-certifications/cloud-learn-provides-no-cost-training-for-developers-and-more
 
-
+<!--
 #### Register at the Partner Advantage site
 
 If you are eligible as a partner of google you can [sign up](https://www.partneradvantage.goog/GCPPRM/s/partnerselfregistration) to [get some Qwiklabs credits](https://edu.google.com/programs/credits/training). You may [sign up](https://inthecloud.withgoogle.com/partner-training/request-training-resources.html) as a new partner or [apply for training discount](https://inthecloud.withgoogle.com/training-discount/register.html).
-
+-->
 
 ### Quickstarts
 
